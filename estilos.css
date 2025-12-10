@@ -1,0 +1,86 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    background-color: black;
+
+  }
+
+  .main{
+    position: absolute;
+    color: white;
+    z-index: 2;
+    font-family: 'Cascadia Code'; 
+    display: flex;
+   justify-content: center;
+   align-items: center;
+   top: 110px;
+   left: 170px;
+  }
+
+  .content{
+    width: 100%;
+    padding: 40px;
+    border-right: 2px solid #fff;
+    margin:30px;
+  }
+
+  h1{
+    font-size: 70px;
+    text-align: center;
+  }
+  p{
+    font-size: 23px;
+    color: rgba(255, 255, 2555, .5);
+    text-align: center;
+    letter-spacing: 10px;
+    line-height: 30px;
+    padding-top: 20px;
+  }
+
+
+
+/* Estilos generales para el botón */
+.button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+/* Estilos para el botón con efecto de neón */
+.btn {
+  padding: 15px 30px;
+  margin-left: 20px;
+  background-color: #ffffff; /* Fondo blanco al principio */
+  color: #64EC4A; /* Letras en el color #64EC4A al principio */
+  border: 2px solid #fff; /* Borde en el color #64EC4A al principio */
+  font-size: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.5s;
+  width: 220px;
+  height: 140px;
+  border-radius: 20px;
+}
+
+/* Estilos para el hover */
+.btn:hover {
+  background: #64EC4A; /* Fondo en el color #64EC4A en el hover */
+  border: 2px solid #64EC4A; /* Borde en el color #64EC4A al principio */
+  color: #050801; /* Letras en negro en el hover */
+  box-shadow: 0 0 5px #64EC4A, 0 0 25px #64EC4A, 0 0 50px #64EC4A, 0 0 200px #64EC4A; /* Box shadow en el color #64EC4A en el hover */
+}
+
+/* Estilos para los pseudo-elementos que generan el efecto de neón */
+.btn span {
+  background: linear-gradient(180deg, transparent, #64EC4A);
+}
+
+
+
+/* Resto de estilos y keyframes se mantienen iguales */
